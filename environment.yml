@@ -1,0 +1,14 @@
+name: langgraph
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - ipykernel
+  - pip
+  - pip:
+      - langgraph
+      - langchain
+      - langchain-openai
+      - python-dotenv
+      - nbformat
+      - rich
